@@ -1,19 +1,11 @@
 # YouTube MCP
 
-Учебный FastMCP: 2 инструмента, 1 промпт и 2 ресурса.
-Без авторизации и БД; данные в памяти, начальный `video_id=1`.
+[Видео с гайдом](https://youtu.be/hTr3TkkYC14)
 
-Установи [uv](https://docs.astral.sh/uv/getting-started/installation/).
-Python 3.13 и зависимости uv подготовит при запуске:
+## Промпт для агента
 
-```sh
-uv run --no-project --python 3.13 --with fastmcp server_stdio.py
+```text
+Подготовь окружение: установи uv, Python 3.13, зависимости проекта и MCP Inspector,
+если их ещё нет. Запусти server_stdio.py и server_http.py одновременно,
+подключи оба сервера к Inspector и открой его в браузере.
 ```
-
-Или HTTP-вариант:
-
-```sh
-uv run --no-project --python 3.13 --with fastmcp server_http.py
-```
-
-Адрес для MCP Inspector: `http://127.0.0.1:8000/mcp`.

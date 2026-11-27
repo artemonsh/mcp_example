@@ -3,3 +3,6 @@
 !README.md
 !server_stdio.py
 !server_http.py
+
+.venv/
+.ruff_cache/
